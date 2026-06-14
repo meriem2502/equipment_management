@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Gestion des comptes</title>
+    <!-- dans <head> de base.html -->
+      {% load static %}
+
+<link rel="stylesheet" href="{% static 'css/custom.css' %}">
+
+</head>
+<body>
+    {% if messages %}
+      <ul>
+        {% for message in messages %}
+          <li>{{ message }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+    
+    {% block content %}{% endblock %}
+</body>
+</html>
